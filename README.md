@@ -32,3 +32,9 @@
 - evals/ — 自测题（恢复演练）
 
 只给方法，不含任何个人数据。欢迎借用、改编。
+
+## 致谢
+- 记忆工具清单来自 X 上 @JasperDai999 的整理帖，从中挑了工具逐个核查小试。
+- 备份方法借鉴 ccches/muse-backup-kit（凭证硬排除、秘密扫描、恢复演练）。
+- 分层索引与 jarvis000000/muse-layered-memory 同构，借了备份保留策略。
+- 体检方法参考 rinke-zk/muse-doctor、yonetomo113/musedoctor、CYH0415/muse-tuning-guide。
